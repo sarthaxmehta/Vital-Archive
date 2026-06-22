@@ -1,0 +1,1788 @@
+{
+    "Hematology": {
+        "Hemoglobin": {
+            "range": [
+                13.5,
+                17.5
+            ],
+            "unit": "g/dL"
+        },
+        "Hematocrit": {
+            "range": [
+                41.0,
+                52.0
+            ],
+            "unit": "%"
+        },
+        "Mean Corpuscular Volume": {
+            "range": [
+                80.0,
+                100.0
+            ],
+            "unit": "fL"
+        },
+        "Mean Corpuscular Hemoglobin": {
+            "range": [
+                27.0,
+                34.0
+            ],
+            "unit": "pg"
+        },
+        "Mean Corpuscular Hemoglobin Concentration": {
+            "range": [
+                31.0,
+                36.0
+            ],
+            "unit": "g/dL"
+        },
+        "Neutrophils": {
+            "range": [
+                1500.0,
+                7700.0
+            ],
+            "unit": "/\u00b5L"
+        },
+        "MPV (mean platelet volume)": {
+            "range": [
+                7.5,
+                12.0
+            ],
+            "unit": "fL"
+        },
+        "Reticulocyte Count": {
+            "range": [
+                0.5,
+                2.5
+            ],
+            "unit": "%"
+        },
+        "Erythropoietin (EPO)": {
+            "range": [
+                4.0,
+                30.0
+            ],
+            "unit": "mIU/mL"
+        },
+        "Zinc Protoporphyrin": {
+            "range": [
+                30.0,
+                70.0
+            ],
+            "unit": "\u00b5mol/mol heme"
+        },
+        "Ferritin Light Chain": {
+            "range": [
+                20.0,
+                200.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Red Cell Distribution Width": {
+            "range": [
+                11.0,
+                14.0
+            ],
+            "unit": "%"
+        },
+        "Platelet Distribution Width (PDW)": {
+            "range": [
+                10.0,
+                17.0
+            ],
+            "unit": "%"
+        },
+        "Immature Platelet Fraction (IPF)": {
+            "range": [
+                1.0,
+                5.0
+            ],
+            "unit": "%"
+        }
+    },
+    "RBCs": {
+        "Red Blood Cell Count": {
+            "range": [
+                4.4,
+                6.1
+            ],
+            "unit": "x10^6/\u00b5L"
+        }
+    },
+    "Infection / Immunity": {
+        "White Blood Cell Count": {
+            "range": [
+                4.0,
+                11000.0
+            ],
+            "unit": "x10^3/\u00b5L"
+        }
+    },
+    "Immunity": {
+        "Lymphocytes": {
+            "range": [
+                1000.0,
+                4800.0
+            ],
+            "unit": "/\u00b5L"
+        },
+        "Monocytes": {
+            "range": [
+                100.0,
+                900.0
+            ],
+            "unit": "/\u00b5L"
+        },
+        "Basophils": {
+            "range": [
+                0.0,
+                200.0
+            ],
+            "unit": "/\u00b5L"
+        }
+    },
+    "Coagulation": {
+        "Platelet Count": {
+            "range": [
+                150.0,
+                450000.0
+            ],
+            "unit": "x10^3/\u00b5L"
+        },
+        "Prothrombin Time": {
+            "range": [
+                11.0,
+                14.0
+            ],
+            "unit": "sec"
+        },
+        "International Normalized Ratio": {
+            "range": [
+                0.9,
+                1.2
+            ],
+            "unit": "ratio"
+        },
+        "Activated Partial Thromboplastin Time": {
+            "range": [
+                25.0,
+                40.0
+            ],
+            "unit": "sec"
+        },
+        "Fibrinogen": {
+            "range": [
+                200.0,
+                400.0
+            ],
+            "unit": "mg/dL"
+        },
+        "D-dimer": {
+            "range": [
+                0.0,
+                500.0
+            ],
+            "unit": "ng/mL FEU"
+        },
+        "Antithrombin III": {
+            "range": [
+                40.0,
+                70.0
+            ],
+            "unit": "%"
+        },
+        "Protein C": {
+            "range": [
+                40.0,
+                70.0
+            ],
+            "unit": "%"
+        },
+        "Protein S": {
+            "range": [
+                30.0,
+                60.0
+            ],
+            "unit": "%"
+        },
+        "Factor VIII activity": {
+            "range": [
+                50.0,
+                200.0
+            ],
+            "unit": "%"
+        },
+        "Thrombin time (TT)": {
+            "range": [
+                14.0,
+                20.0
+            ],
+            "unit": "sec"
+        },
+        "Bleeding time (historical)": {
+            "range": [
+                2.0,
+                9.0
+            ],
+            "unit": "min"
+        },
+        "Vitamin K1": {
+            "range": [
+                0.1,
+                2.2
+            ],
+            "unit": "ng/mL"
+        },
+        "Coagulation Factor VIII": {
+            "range": [
+                50.0,
+                150.0
+            ],
+            "unit": "%"
+        },
+        "Coagulation Factor IX": {
+            "range": [
+                60.0,
+                140.0
+            ],
+            "unit": "%"
+        },
+        "Coagulation Factor XI": {
+            "range": [
+                65.0,
+                135.0
+            ],
+            "unit": "%"
+        },
+        "Fibrin Degradation Products": {
+            "range": [
+                0.0,
+                5.0
+            ],
+            "unit": "\u00b5g/mL"
+        },
+        "Plasminogen": {
+            "range": [
+                75.0,
+                130.0
+            ],
+            "unit": "%"
+        },
+        "Thrombin-Antithrombin Complex": {
+            "range": [
+                0.0,
+                4.0
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Prothrombin Fragment 1+2": {
+            "range": [
+                69.0,
+                229.0
+            ],
+            "unit": "pmole/L"
+        }
+    },
+    "Electrolytes": {
+        "Sodium": {
+            "range": [
+                136.0,
+                145.0
+            ],
+            "unit": "mEq/L"
+        },
+        "Potassium": {
+            "range": [
+                3.5,
+                5.0
+            ],
+            "unit": "mEq/L"
+        },
+        "Chloride": {
+            "range": [
+                95.0,
+                110.0
+            ],
+            "unit": "mEq/L"
+        },
+        "Calcium": {
+            "range": [
+                8.5,
+                10.5
+            ],
+            "unit": "mg/dL"
+        },
+        "Ionized calcium": {
+            "range": [
+                1.12,
+                1.32
+            ],
+            "unit": "mEq/L"
+        },
+        "Phosphate": {
+            "range": [
+                2.5,
+                4.5
+            ],
+            "unit": "mg/dL"
+        },
+        "Magnesium": {
+            "range": [
+                1.7,
+                2.5
+            ],
+            "unit": "mEq/L"
+        }
+    },
+    "Acid-base": {
+        "Carbon Dioxide": {
+            "range": [
+                22.0,
+                28.0
+            ],
+            "unit": "mEq/L"
+        },
+        "Blood gas: pH": {
+            "range": [
+                7.35,
+                7.45
+            ],
+            "unit": "unitless"
+        }
+    },
+    "Metabolic": {
+        "Anion gap": {
+            "range": [
+                8.0,
+                16.0
+            ],
+            "unit": "mEq/L"
+        },
+        "Glucose": {
+            "range": [
+                70.0,
+                126.0
+            ],
+            "unit": "mg/dL"
+        },
+        "Uric Acid": {
+            "range": [
+                3.5,
+                7.0
+            ],
+            "unit": "mg/dL"
+        },
+        "Insulin (fasting)": {
+            "range": [
+                2.0,
+                25.0
+            ],
+            "unit": "\u00b5IU/mL"
+        },
+        "Lactate": {
+            "range": [
+                0.5,
+                2.2
+            ],
+            "unit": "mmol/L"
+        },
+        "Anion gap (ABG)": {
+            "range": [
+                8.0,
+                16.0
+            ],
+            "unit": "mEq/L"
+        },
+        "Osmolality (serum)": {
+            "range": [
+                275.0,
+                295.0
+            ],
+            "unit": "mOsm/kg"
+        },
+        "Ceruloplasmin": {
+            "range": [
+                20.0,
+                60.0
+            ],
+            "unit": "mg/dL"
+        },
+        "Beta-hydroxybutyrate (blood)": {
+            "range": [
+                0.0,
+                0.6
+            ],
+            "unit": "mmol/L"
+        },
+        "Methylmalonic acid (MMA)": {
+            "range": [
+                0.08,
+                0.4
+            ],
+            "unit": "\u00b5mol/L"
+        },
+        "HOMA-IR (calculated)": {
+            "range": [
+                1.0,
+                2.5
+            ],
+            "unit": "unitless"
+        },
+        "Glycated albumin": {
+            "range": [
+                11.0,
+                16.0
+            ],
+            "unit": "% avg"
+        },
+        "Fructosamine": {
+            "range": [
+                200.0,
+                285.0
+            ],
+            "unit": "\u00b5mol/L"
+        },
+        "Osmolality, Serum": {
+            "range": [
+                275.0,
+                295.0
+            ],
+            "unit": "mOsm/kg"
+        },
+        "Coenzyme Q10": {
+            "range": [
+                0.5,
+                1.5
+            ],
+            "unit": "\u00b5g/mL"
+        },
+        "Anion Gap": {
+            "range": [
+                8.0,
+                16.0
+            ],
+            "unit": "mEq/L"
+        }
+    },
+    "Endocrine": {
+        "Hemoglobin A1c": {
+            "range": [
+                5.7,
+                6.5
+            ],
+            "unit": "%"
+        },
+        "Thyroid-Stimulating Hormone": {
+            "range": [
+                0.4,
+                4.0
+            ],
+            "unit": "\u00b5IU/mL"
+        },
+        "Free Thyroxine": {
+            "range": [
+                0.8,
+                1.8
+            ],
+            "unit": "ng/dL"
+        },
+        "Free Triiodothyronine": {
+            "range": [
+                2.3,
+                4.2
+            ],
+            "unit": "pg/mL"
+        },
+        "Anti-TPO antibodies": {
+            "range": [
+                10.0,
+                35.0
+            ],
+            "unit": "IU/mL"
+        },
+        "Cortisol": {
+            "range": [
+                5.0,
+                20.0
+            ],
+            "unit": "\u00b5g/dL"
+        },
+        "ACTH": {
+            "range": [
+                10.0,
+                60.0
+            ],
+            "unit": "pg/mL"
+        },
+        "Fasting C-peptide": {
+            "range": [
+                0.5,
+                2.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Prolactin": {
+            "range": [
+                10.0,
+                20.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Aldosterone/renin ratio": {
+            "range": [
+                20.0,
+                30.0
+            ],
+            "unit": "ratio"
+        },
+        "HOMA-B (beta cell function)": {
+            "range": [
+                100.0,
+                100.0
+            ],
+            "unit": "% normal"
+        },
+        "Fructosamine": {
+            "range": [
+                200.0,
+                285.0
+            ],
+            "unit": "\u00b5mol/L"
+        },
+        "Chromogranin A": {
+            "range": [
+                93.0,
+                93.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Thyroxine-binding Globulin (TBG)": {
+            "range": [
+                13.0,
+                30.0
+            ],
+            "unit": "mg/L"
+        },
+        "Serum Androstenedione": {
+            "range": [
+                50.0,
+                200.0
+            ],
+            "unit": "ng/dL"
+        },
+        "Glucose Tolerance (2h)": {
+            "range": [
+                140.0,
+                140.0
+            ],
+            "unit": "mg/dL"
+        },
+        "C-Peptide": {
+            "range": [
+                0.8,
+                3.1
+            ],
+            "unit": "ng/mL"
+        }
+    },
+    "Kidney": {
+        "Blood Urea Nitrogen": {
+            "range": [
+                7.0,
+                20.0
+            ],
+            "unit": "mg/dL"
+        },
+        "Creatinine": {
+            "range": [
+                0.6,
+                1.3
+            ],
+            "unit": "mg/dL"
+        },
+        "eGFR (estimated GFR)": {
+            "range": [
+                30.0,
+                60.0
+            ],
+            "unit": "mL/min/1.73m\u00b2"
+        },
+        "Urine albumin/creatinine ratio (UACR)": {
+            "range": [
+                15.0,
+                30.0
+            ],
+            "unit": "mg/g"
+        },
+        "Serum NGAL (neutrophil gelatinase-associated lipocalin)": {
+            "range": [
+                100.0,
+                150.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Serum cystatin C": {
+            "range": [
+                0.6,
+                1.2
+            ],
+            "unit": "mg/L"
+        },
+        "Cystatin C": {
+            "range": [
+                0.6,
+                1.0
+            ],
+            "unit": "mg/L"
+        },
+        "Uric Acid Clearance": {
+            "range": [
+                7.0,
+                12.0
+            ],
+            "unit": "mL/min"
+        },
+        "Chloride, Urine": {
+            "range": [
+                110.0,
+                250.0
+            ],
+            "unit": "mmol/L"
+        }
+    },
+    "Renal": {
+        "Urine Specific Gravity": {
+            "range": [
+                1.005,
+                1.03
+            ],
+            "unit": ""
+        },
+        "Urinalysis RBCs": {
+            "range": [
+                0.0,
+                3.0
+            ],
+            "unit": "cells/hpf"
+        },
+        "Urinalysis WBCs": {
+            "range": [
+                0.0,
+                5.0
+            ],
+            "unit": "cells/hpf"
+        },
+        "Fractional excretion of sodium (FENa)": {
+            "range": [
+                1.0,
+                2.0
+            ],
+            "unit": "%"
+        },
+        "Fractional excretion of urea (FEUrea)": {
+            "range": [
+                35.0,
+                50.0
+            ],
+            "unit": "%"
+        }
+    },
+    "Liver/Nutrition": {
+        "Total Protein": {
+            "range": [
+                6.0,
+                8.3
+            ],
+            "unit": "g/dL"
+        },
+        "Albumin": {
+            "range": [
+                3.5,
+                5.0
+            ],
+            "unit": "g/dL"
+        },
+        "Albumin/Globulin Ratio": {
+            "range": [
+                1.0,
+                2.0
+            ],
+            "unit": "ratio"
+        }
+    },
+    "Nutrition": {
+        "Prealbumin (transthyretin)": {
+            "range": [
+                19.0,
+                40.0
+            ],
+            "unit": "mg/dL"
+        }
+    },
+    "LFTs": {
+        "Alanine Aminotransferase": {
+            "range": [
+                7.0,
+                40.0
+            ],
+            "unit": "IU/L"
+        },
+        "Aspartate Aminotransferase": {
+            "range": [
+                8.0,
+                40.0
+            ],
+            "unit": "IU/L"
+        },
+        "Alkaline Phosphatase": {
+            "range": [
+                40.0,
+                120.0
+            ],
+            "unit": "IU/L"
+        },
+        "Gamma-Glutamyl Transferase": {
+            "range": [
+                8.0,
+                60.0
+            ],
+            "unit": "IU/L"
+        },
+        "5'-nucleotidase": {
+            "range": [
+                0.0,
+                12.0
+            ],
+            "unit": "U/L"
+        },
+        "AST/ALT Ratio": {
+            "range": [
+                0.7,
+                2.0
+            ],
+            "unit": "ratio"
+        }
+    },
+    "Hepatic encephalopathy": {
+        "Ammonia": {
+            "range": [
+                10.0,
+                50.0
+            ],
+            "unit": "\u00b5mol/L"
+        }
+    },
+    "Liver": {
+        "Prothrombin Time": {
+            "range": [
+                11.0,
+                14.0
+            ],
+            "unit": "sec"
+        },
+        "Alpha-1 Antitrypsin": {
+            "range": [
+                90.0,
+                200.0
+            ],
+            "unit": "mg/dL"
+        },
+        "Plasma Ammonia": {
+            "range": [
+                10.0,
+                50.0
+            ],
+            "unit": "\u00b5mol/L"
+        }
+    },
+    "Cardiac": {
+        "CK-MB": {
+            "range": [
+                0.0,
+                5.0
+            ],
+            "unit": "U/L"
+        }
+    },
+    "Inflammation": {
+        "C-Reactive Protein": {
+            "range": [
+                3.0,
+                10.0
+            ],
+            "unit": "mg/L"
+        },
+        "Erythrocyte Sedimentation Rate": {
+            "range": [
+                15.0,
+                30.0
+            ],
+            "unit": "mm/hr"
+        },
+        "Serum amyloid A": {
+            "range": [
+                0.0,
+                10.0
+            ],
+            "unit": "mg/L"
+        }
+    },
+    "Cardio risk": {
+        "hs-CRP": {
+            "range": [
+                1.0,
+                3.0
+            ],
+            "unit": "mg/L"
+        }
+    },
+    "Iron stores": {
+        "Ferritin": {
+            "range": [
+                24.0,
+                300.0
+            ],
+            "unit": "ng/mL"
+        }
+    },
+    "Iron": {
+        "Iron": {
+            "range": [
+                60.0,
+                175.0
+            ],
+            "unit": "\u00b5g/dL"
+        },
+        "Total Iron Binding Capacity": {
+            "range": [
+                240.0,
+                450.0
+            ],
+            "unit": "\u00b5g/dL"
+        },
+        "Transferrin Saturation": {
+            "range": [
+                20.0,
+                50.0
+            ],
+            "unit": "%"
+        },
+        "Serum sTfR (soluble transferrin receptor)": {
+            "range": [
+                1.0,
+                2.5
+            ],
+            "unit": "mg/L"
+        }
+    },
+    "Vitamins": {
+        "Vitamin B12": {
+            "range": [
+                200.0,
+                900.0
+            ],
+            "unit": "pg/mL"
+        },
+        "Folate": {
+            "range": [
+                3.0,
+                20.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Vitamin A (retinol)": {
+            "range": [
+                20.0,
+                80.0
+            ],
+            "unit": "\u00b5g/dL"
+        },
+        "Vitamin E (alpha-tocopherol)": {
+            "range": [
+                5.0,
+                20.0
+            ],
+            "unit": "\u00b5g/mL"
+        },
+        "Vitamin K (phylloquinone)": {
+            "range": [
+                0.2,
+                1.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Vitamin C (ascorbic acid)": {
+            "range": [
+                23.0,
+                200.0
+            ],
+            "unit": "\u00b5mol/L"
+        },
+        "Niacin (B3)": {
+            "range": [
+                10.0,
+                35.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Pyridoxine (B6)": {
+            "range": [
+                5.0,
+                100.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Vitamin B1 (Thiamine)": {
+            "range": [
+                66.0,
+                200.0
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Vitamin B2 (Riboflavin)": {
+            "range": [
+                137.0,
+                370.0
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Vitamin B5 (Pantothenic Acid)": {
+            "range": [
+                1.0,
+                5.0
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Vitamin B7 (Biotin)": {
+            "range": [
+                200.0,
+                600.0
+            ],
+            "unit": "ng/L"
+        },
+        "Vitamin D2": {
+            "range": [
+                20.0,
+                50.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Vitamin D3": {
+            "range": [
+                30.0,
+                60.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Vitamin E (Tocopherol)": {
+            "range": [
+                5.0,
+                20.0
+            ],
+            "unit": "mg/L"
+        },
+        "Vitamin K2": {
+            "range": [
+                0.2,
+                2.0
+            ],
+            "unit": "ng/mL"
+        }
+    },
+    "Lipids": {
+        "Total Cholesterol": {
+            "range": [
+                200.0,
+                240.0
+            ],
+            "unit": "mg/dL"
+        },
+        "LDL Cholesterol": {
+            "range": [
+                100.0,
+                160.0
+            ],
+            "unit": "mg/dL"
+        },
+        "HDL Cholesterol": {
+            "range": [
+                20.0,
+                40.0
+            ],
+            "unit": "mg/dL"
+        },
+        "Triglycerides": {
+            "range": [
+                90.0,
+                150.0
+            ],
+            "unit": "mg/dL"
+        },
+        "Apolipoprotein B (ApoB)": {
+            "range": [
+                90.0,
+                130.0
+            ],
+            "unit": "mg/dL"
+        },
+        "Lp(a) (lipoprotein a)": {
+            "range": [
+                15.0,
+                30.0
+            ],
+            "unit": "nmol/L or mg/dL"
+        }
+    },
+    "Reproductive": {
+        "HCG (pregnancy)": {
+            "range": [
+                5.0,
+                100000.0
+            ],
+            "unit": "mIU/mL"
+        },
+        "Sperm count / semen analysis": {
+            "range": [
+                15.0,
+                15.0
+            ],
+            "unit": "mln/mL"
+        },
+        "Semen morphology (Kruger)": {
+            "range": [
+                4.0,
+                4.0
+            ],
+            "unit": "% normal"
+        }
+    },
+    "Tumor marker": {
+        "Prostate-Specific Antigen": {
+            "range": [
+                1.0,
+                4.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Carcinoembryonic Antigen": {
+            "range": [
+                3.0,
+                5.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Alpha-Fetoprotein": {
+            "range": [
+                5.0,
+                10.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Cancer Antigen 125": {
+            "range": [
+                12.0,
+                35.0
+            ],
+            "unit": "units/mL"
+        },
+        "Cancer Antigen 19-9": {
+            "range": [
+                25.0,
+                37.0
+            ],
+            "unit": "units/mL"
+        },
+        "CA 15-3 (breast cancer)": {
+            "range": [
+                30.0,
+                30.0
+            ],
+            "unit": "units/mL"
+        }
+    },
+    "Autoimmune": {
+        "TSH receptor antibody (TRAb)": {
+            "range": [
+                1.0,
+                1.75
+            ],
+            "unit": "IU/L"
+        }
+    },
+    "Immune": {
+        "Complement C3": {
+            "range": [
+                90.0,
+                180.0
+            ],
+            "unit": "mg/dL"
+        },
+        "Complement C4": {
+            "range": [
+                10.0,
+                50.0
+            ],
+            "unit": "mg/dL"
+        },
+        "Neutrophil-to-Lymphocyte Ratio (NLR)": {
+            "range": [
+                1.0,
+                3.0
+            ],
+            "unit": "-"
+        },
+        "Monocyte-to-Lymphocyte Ratio (MLR)": {
+            "range": [
+                0.2,
+                0.4
+            ],
+            "unit": "-"
+        }
+    },
+    "Pulmonary": {
+        "PaO2 (arterial)": {
+            "range": [
+                75.0,
+                100.0
+            ],
+            "unit": "mmHg"
+        },
+        "O2 saturation (arterial)": {
+            "range": [
+                95.0,
+                100.0
+            ],
+            "unit": "%"
+        },
+        "Alpha-1 antitrypsin (serum)": {
+            "range": [
+                90.0,
+                200.0
+            ],
+            "unit": "mg/dL"
+        }
+    },
+    "Respiratory": {
+        "PaCO2 (arterial)": {
+            "range": [
+                35.0,
+                45.0
+            ],
+            "unit": "mmHg"
+        }
+    },
+    "GI": {
+        "Stool calprotectin": {
+            "range": [
+                25.0,
+                50.0
+            ],
+            "unit": "\u00b5g/g"
+        }
+    },
+    "Trace elements": {
+        "Selenium": {
+            "range": [
+                70.0,
+                400.0
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Zinc": {
+            "range": [
+                70.0,
+                130.0
+            ],
+            "unit": "\u00b5g/dL"
+        },
+        "Copper": {
+            "range": [
+                70.0,
+                140.0
+            ],
+            "unit": "\u00b5g/dL"
+        }
+    },
+    "Renal/Oncology": {
+        "Beta-2 microglobulin": {
+            "range": [
+                0.8,
+                2.5
+            ],
+            "unit": "mg/L"
+        }
+    },
+    "Hemolysis": {
+        "Haptoglobin": {
+            "range": [
+                30.0,
+                200.0
+            ],
+            "unit": "g/L"
+        }
+    },
+    "muscle": {
+        "Myoglobin": {
+            "range": [
+                70.0,
+                72.0
+            ],
+            "unit": "ng/mL"
+        }
+    },
+    "Metabolism": {
+        "Carnitine (total)": {
+            "range": [
+                25.0,
+                50.0
+            ],
+            "unit": "\u00b5mol/L"
+        },
+        "Retinol Binding Protein": {
+            "range": [
+                3.0,
+                6.0
+            ],
+            "unit": "mg/dL"
+        },
+        "Vitamin B4 (Choline)": {
+            "range": [
+                7.0,
+                20.0
+            ],
+            "unit": "\u00b5mol/L"
+        }
+    },
+    "Cardio/Metabolic": {
+        "Homocysteine": {
+            "range": [
+                15.0,
+                15.0
+            ],
+            "unit": "\u00b5mol/L"
+        }
+    },
+    "Infection": {
+        "Procalcitonin": {
+            "range": [
+                0.05,
+                0.5
+            ],
+            "unit": "ng/mL"
+        }
+    },
+    "Micronutrients": {
+        "Folate RBC": {
+            "range": [
+                150.0,
+                600.0
+            ],
+            "unit": "ng/mL"
+        }
+    },
+    "Infectious": {
+        "Serum galactomannan": {
+            "range": [
+                0.5,
+                0.5
+            ],
+            "unit": "index"
+        }
+    },
+    "Neurology": {
+        "CSF glucose (if relevant)": {
+            "range": [
+                40.0,
+                40.0
+            ],
+            "unit": "mg/dL"
+        },
+        "CSF protein": {
+            "range": [
+                45.0,
+                45.0
+            ],
+            "unit": "mg/dL"
+        },
+        "CSF cell count (WBC)": {
+            "range": [
+                0.0,
+                5.0
+            ],
+            "unit": "cells/\u00b5L"
+        },
+        "CSF RBCs": {
+            "range": [
+                0.0,
+                0.0
+            ],
+            "unit": "cells/\u00b5L"
+        },
+        "S100B Protein": {
+            "range": [
+                0.0,
+                0.105
+            ],
+            "unit": "ng/mL"
+        },
+        "Lactate, CSF": {
+            "range": [
+                1.2,
+                2.1
+            ],
+            "unit": "mmol/L"
+        },
+        "Serotonin": {
+            "range": [
+                101.0,
+                283.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Homovanillic Acid": {
+            "range": [
+                1.0,
+                7.0
+            ],
+            "unit": "\u00b5mol/24h"
+        },
+        "Vanillylmandelic Acid (VMA)": {
+            "range": [
+                2.0,
+                7.0
+            ],
+            "unit": "mg/24h"
+        }
+    },
+    "Allergy": {
+        "Serum tryptase (mast cell activation)": {
+            "range": [
+                11.0,
+                11.4
+            ],
+            "unit": "ng/mL"
+        },
+        "Serum IgE": {
+            "range": [
+                100.0,
+                150.0
+            ],
+            "unit": "kU/L"
+        },
+        "Eosinophils": {
+            "range": [
+                0.0,
+                500.0
+            ],
+            "unit": "/\u00b5L"
+        }
+    },
+    "Heart": {
+        "Brain Natriuretic Peptide": {
+            "range": [
+                40.0,
+                100.0
+            ],
+            "unit": "pg/mL"
+        }
+    },
+    "Immune System": {
+        "Neutrophil-to-Lymphocyte Ratio": {
+            "range": [
+                1.0,
+                3.0
+            ],
+            "unit": "ratio"
+        },
+        "Procalcitonin": {
+            "range": [
+                0.0,
+                0.05
+            ],
+            "unit": "ng/mL"
+        }
+    },
+    "Muscle": {
+        "Myoglobin": {
+            "range": [
+                25.0,
+                72.0
+            ],
+            "unit": "ng/mL"
+        }
+    },
+    "Cardiovascular": {
+        "Apolipoprotein A1": {
+            "range": [
+                120.0,
+                160.0
+            ],
+            "unit": "mg/dL"
+        }
+    },
+    "Oxidative Stress": {
+        "Malondialdehyde": {
+            "range": [
+                1.0,
+                3.0
+            ],
+            "unit": "\u00b5mol/L"
+        }
+    },
+    "Antioxidant Defense": {
+        "Glutathione Peroxidase": {
+            "range": [
+                4200.0,
+                6400.0
+            ],
+            "unit": "U/L"
+        },
+        "Catalase Activity": {
+            "range": [
+                50.0,
+                100.0
+            ],
+            "unit": "U/mg protein"
+        },
+        "Superoxide Dismutase Activity": {
+            "range": [
+                1500.0,
+                3000.0
+            ],
+            "unit": "U/mg protein"
+        }
+    },
+    "DNA Damage": {
+        "8-Hydroxy-2'-deoxyguanosine (8-OHdG)": {
+            "range": [
+                5.0,
+                25.0
+            ],
+            "unit": "ng/mg creatinine"
+        }
+    },
+    "Trace Elements": {
+        "Manganese, Serum": {
+            "range": [
+                4.0,
+                15.0
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Vanadium, Serum": {
+            "range": [
+                0.1,
+                1.0
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Rubidium, Serum": {
+            "range": [
+                100.0,
+                300.0
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Strontium, Serum": {
+            "range": [
+                50.0,
+                150.0
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Boron, Serum": {
+            "range": [
+                10.0,
+                30.0
+            ],
+            "unit": "\u00b5g/L"
+        }
+    },
+    "Heavy Metals": {
+        "Thallium, Blood": {
+            "range": [
+                0.0,
+                0.5
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Nickel, Serum": {
+            "range": [
+                0.2,
+                0.7
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Chromium, Serum": {
+            "range": [
+                0.1,
+                0.5
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Cobalt, Serum": {
+            "range": [
+                0.1,
+                0.9
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Bismuth, Blood": {
+            "range": [
+                0.0,
+                0.5
+            ],
+            "unit": "\u00b5g/L"
+        }
+    },
+    "Minerals": {
+        "Iodine, Urine": {
+            "range": [
+                100.0,
+                199.0
+            ],
+            "unit": "\u00b5g/L"
+        }
+    },
+    "Carotenoids": {
+        "Lutein": {
+            "range": [
+                1.0,
+                5.0
+            ],
+            "unit": "\u00b5g/dL"
+        },
+        "Zeaxanthin": {
+            "range": [
+                1.0,
+                5.0
+            ],
+            "unit": "\u00b5g/dL"
+        },
+        "Beta-Cryptoxanthin": {
+            "range": [
+                5.0,
+                20.0
+            ],
+            "unit": "\u00b5g/dL"
+        },
+        "Lycopene": {
+            "range": [
+                10.0,
+                50.0
+            ],
+            "unit": "\u00b5g/dL"
+        },
+        "Alpha-Carotene": {
+            "range": [
+                2.0,
+                15.0
+            ],
+            "unit": "\u00b5g/dL"
+        }
+    },
+    "Antioxidants": {
+        "Gamma-Tocopherol": {
+            "range": [
+                0.3,
+                5.0
+            ],
+            "unit": "mg/L"
+        }
+    },
+    "Muscle/Heart": {
+        "Serum Myoglobin": {
+            "range": [
+                10.0,
+                92.0
+            ],
+            "unit": "ng/mL"
+        }
+    },
+    "Mitochondrial Function": {
+        "Coenzyme Q10": {
+            "range": [
+                0.5,
+                1.5
+            ],
+            "unit": "\u00b5g/mL"
+        }
+    },
+    "Liver/Copper Transport": {
+        "Ceruloplasmin": {
+            "range": [
+                20.0,
+                40.0
+            ],
+            "unit": "mg/dL"
+        }
+    },
+    "Lung/Liver": {
+        "Alpha-1 Antitrypsin": {
+            "range": [
+                90.0,
+                200.0
+            ],
+            "unit": "mg/dL"
+        }
+    },
+    "Immune/Granulomatous Disease": {
+        "Serum Angiotensin-Converting Enzyme (ACE)": {
+            "range": [
+                8.0,
+                52.0
+            ],
+            "unit": "U/L"
+        }
+    },
+    "Adrenal Hormones": {
+        "Plasma Free Metanephrines": {
+            "range": [
+                90.0,
+                90.0
+            ],
+            "unit": "pg/mL"
+        }
+    },
+    "Adrenal Steroid Hormones": {
+        "Serum 17-Hydroxyprogesterone": {
+            "range": [
+                20.0,
+                200.0
+            ],
+            "unit": "ng/dL"
+        }
+    },
+    "Fasting": {
+        "Serum Insulin": {
+            "range": [
+                2.0,
+                50.0
+            ],
+            "unit": "Endocrine"
+        }
+    },
+    "Endocrine Hormone": {
+        "Parathyroid Hormone (PTH)": {
+            "range": [
+                10.0,
+                65.0
+            ],
+            "unit": "pg/mL"
+        }
+    },
+    "Trace Element": {
+        "Boron": {
+            "range": [
+                50.0,
+                150.0
+            ],
+            "unit": "\u00b5g/L"
+        }
+    },
+    "Drug/Therapeutic Level": {
+        "Lithium": {
+            "range": [
+                0.6,
+                1.2
+            ],
+            "unit": "mEq/L"
+        },
+        "Valproic Acid": {
+            "range": [
+                50.0,
+                100.0
+            ],
+            "unit": "\u00b5g/mL"
+        },
+        "Theophylline": {
+            "range": [
+                10.0,
+                20.0
+            ],
+            "unit": "\u00b5g/mL"
+        },
+        "Carbamazepine": {
+            "range": [
+                4.0,
+                12.0
+            ],
+            "unit": "\u00b5g/mL"
+        },
+        "Phenytoin": {
+            "range": [
+                10.0,
+                20.0
+            ],
+            "unit": "\u00b5g/mL"
+        }
+    },
+    "Immunosuppressant": {
+        "Cyclosporine": {
+            "range": [
+                100.0,
+                400.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Tacrolimus": {
+            "range": [
+                5.0,
+                15.0
+            ],
+            "unit": "ng/mL"
+        },
+        "Sirolimus": {
+            "range": [
+                5.0,
+                15.0
+            ],
+            "unit": "ng/mL"
+        }
+    },
+    "Psychiatric Drug Level": {
+        "Clozapine": {
+            "range": [
+                350.0,
+                600.0
+            ],
+            "unit": "ng/mL"
+        }
+    },
+    "Heavy Metal": {
+        "Lead": {
+            "range": [
+                0.0,
+                5.0
+            ],
+            "unit": "\u00b5g/dL"
+        },
+        "Mercury": {
+            "range": [
+                0.0,
+                5.0
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Cadmium": {
+            "range": [
+                0.0,
+                1.0
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Arsenic": {
+            "range": [
+                0.0,
+                10.0
+            ],
+            "unit": "\u00b5g/L"
+        },
+        "Uranium": {
+            "range": [
+                0.0,
+                0.01
+            ],
+            "unit": "\u00b5g/L"
+        }
+    }
+}

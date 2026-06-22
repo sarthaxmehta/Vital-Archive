@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+sqlalchemy
+python-multipart
+pdfplumber
+google-generativeai
+sentence-transformers
+torch
+pandas
+openpyxl
+pydantic
+pydantic-settings
+google-auth
